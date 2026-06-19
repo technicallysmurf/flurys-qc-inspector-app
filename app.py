@@ -203,11 +203,11 @@ st.markdown(
           linear-gradient(180deg,#FDEFF4 0%, #FBD9E6 100%);
         color: var(--ink);
       }
-      .block-container {max-width: 720px; padding: 1.3rem 1rem 3rem;}
+      .block-container {max-width: 720px; padding: 4.2rem 1rem 3rem;}
       h1, h2, h3 {font-family: 'Playfair Display', serif; color: var(--deep);}
       div, p, label, span, button {font-family: 'Poppins', sans-serif;}
-      .brand-row {display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:8px;}
-      .brand {font-family:'Pinyon Script', cursive; font-size:54px; color:var(--pink); line-height:.9;}
+      .brand-row {display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:10px;}
+      .brand {font-family:'Pinyon Script', cursive; font-size:54px; color:var(--pink); line-height:1.15; padding-top:6px;}
       .eyebrow {font-size:11px; letter-spacing:.16em; color:var(--maroon); font-weight:700; text-transform:uppercase; text-align:right;}
       .tagline {font-size:13px; color:#9C5C73; font-style:italic; margin-top:-10px; margin-bottom:18px;}
       .metric-card {
@@ -239,7 +239,7 @@ st.markdown(
       @media (max-width: 520px) {
         .brand {font-size:44px;}
         .eyebrow {font-size:9px;}
-        .block-container {padding-left:.75rem; padding-right:.75rem;}
+        .block-container {padding:3.6rem .75rem 3rem;}
       }
     </style>
     """,
